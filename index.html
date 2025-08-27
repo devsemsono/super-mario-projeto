@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Super Mario - Pesquisa</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #fff8f0; }
+    header { background-color: #d32f2f; }
+    footer { background-color: #d32f2f; color: white; }
+  </style>
+</head>
+<body>
+  <!-- Cabeçalho apenas com logo -->
+  <header class="p-4 text-center">
+    <img src="img/mario-logo.png" alt="Logotipo do Super Mario" class="nav-img" loading="lazy" width="150">
+  </header>
+
+  <main class="container my-5">
+    <!-- Pesquisa -->
+    <section id="pesquisa" class="my-5">
+      <h2 class="text-center mb-4">Pesquise sobre Super Mario</h2>
+      <div class="d-flex justify-content-center">
+        <form action="https://www.google.com/search" method="get" target="_blank" class="d-flex w-75">
+          <input type="text" name="q" class="form-control me-2" placeholder="Digite sua pesquisa sobre Super Mario">
+          <button type="submit" class="btn btn-danger">Pesquisar</button>
+        </form>
+      </div>
+    </section>
+
+     <!-- História -->
+    <section id="historia" class="my-5">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2>A História de Super Mario</h2>
+          <p>Super Mario é uma série de jogos criada pela Nintendo, protagonizada pelo personagem Mario, um encanador italiano que vive no Reino do Cogumelo. Sua missão é resgatar a Princesa Peach das garras do vilão Bowser. Desde sua estreia em 1985, a franquia se tornou um dos maiores sucessos da história dos videogames.</p>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="img/historia.jpg" alt="História do Super Mario" class="img-fluid rounded-4">
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="my-5">
+      <h2 class="text-center mb-4">Galeria</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <img src="img/mario1.jpg" class="img-fluid rounded-4" alt="Super Mario JPG">
+        </div>
+        <div class="col-md-4">
+          <img src="img/mario2.png" class="img-fluid rounded-4" alt="Super Mario 2">
+        </div>
+        <div class="col-md-4">
+          <img src="img/mario3.jpg" class="img-fluid rounded-4" alt="Super Mario 3">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contato -->
+    <section id="contato" class="my-5">
+      <div class="container p-5 bg-light rounded-4">
+        <h2 class="mb-4">Entre em Contato</h2>
+        <form>
+          <div class="mb-3">
+            <label for="nome" class="form-label">Nome</label>
+            <input type="text" id="nome" name="nome" class="form-control" placeholder="Digite seu nome">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="Digite seu email">
+          </div>
+          <div class="mb-3">
+            <label for="mensagem" class="form-label">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" class="form-control" rows="4" placeholder="Digite sua mensagem"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 text-center">
+    <p>© 2025 Mundo do Super Mario</p>
+  </footer>
+</body>
+</html>
